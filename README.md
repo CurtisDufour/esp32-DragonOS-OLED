@@ -7,7 +7,9 @@ https://github.com/user-attachments/assets/84f57fa9-59c4-43dc-a322-3ceba04ba7c5
 # Hardware Requirements
 
 • Microcontroller: ESP32 DevKit (e.g., ESP32-WROOM-32)
+
 • Display: 0.96" or 1.3" I2C OLED Display (SSD1306 / SH1106)
+
 • Cables: Micro-USB / USB-C data cable and jumper wires
 
 # Wiring / Pinout
