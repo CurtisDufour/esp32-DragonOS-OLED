@@ -13,15 +13,15 @@ https://github.com/user-attachments/assets/84f57fa9-59c4-43dc-a322-3ceba04ba7c5
 # Wiring / Pinout
 
 
-OLED Pin	ESP32 Pin	Notes
-VCC / VDD
-	3V3	3.3V power
-GND
-	GND	Common ground
-SCL / SCK
-	GPIO 3	Default I2C Clock
-SDA
-	GPIO 1	Default I2C Data
+
+
+| OLED Pin | ESP32 Pin | Notes |
+| :--- | :--- | :--- |
+| **VCC / VDD** | `3V3` | 3.3V power |
+| **GND** | `GND` | Common ground |
+| **SCL / SCK** | `GPIO 3` | I2C Clock |
+| **SDA** | `GPIO 1` | I2C Data |
+
 
 
 # Prerequisites
