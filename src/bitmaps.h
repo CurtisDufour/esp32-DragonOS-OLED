@@ -1,7 +1,13 @@
 #ifndef BITMAPS_H
 #define BITMAPS_H
 
-#include <clib/u8g2.h> // Makes sure your IDE recognizes U8X8_PROGMEM
+#include <Arduino.h>
+
+#ifndef U8X8_PROGMEM
+#define U8X8_PROGMEM PROGMEM
+#endif
+
+
 
 static const unsigned char dragonOSBitmap[] U8X8_PROGMEM = {
   // ... your 1024 bytes of data ...
